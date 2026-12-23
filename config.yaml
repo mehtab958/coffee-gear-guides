@@ -1,0 +1,18 @@
+# ---- Your site ----
+site:
+  name: "Kettle & Burr"            # change to any name you like (never put "Amazon" in it)
+  tagline: "Home coffee gear, compared on the specs that matter."
+  base_url: "https://mehtab958.github.io/coffee-gear-guides"   # GitHub fills this in by itself when it publishes
+  contact_email: ""                              # optional: shown publicly on the Contact and Privacy pages
+  contact_url: "https://github.com/mehtab958/coffee-gear-guides/issues"   # used while there is no email
+
+# ---- Your Amazon tracking IDs ----
+# Paste them exactly as Amazon shows them. Leave as "" until you have them.
+# While empty, links still work but earn nothing, and no affiliate notice is shown.
+amazon:
+  us_tag: ""      # looks like: yourname-20
+  uk_tag: ""      # looks like: yourname-21
+
+# ---- Threads ----
+threads:
+  link_mode: "reply"      # "reply" = link goes in a reply; "attach" = link card on the post

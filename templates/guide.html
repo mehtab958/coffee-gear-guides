@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block head %}<script type="application/ld+json">{{ json_ld | safe }}</script>{% endblock %}
+{% block main %}
+<article>
+  <div class="guide-head"><div class="wrap">
+    <div><h1>{{ g.title }}</h1><p>{{ g.description }}</p><p class="meta">Published {{ g.when }}. Compared from specs and published tests, not tested by us.</p></div>
+    {{ icon(g.icon) | safe }}
+  </div></div>
+  <div class="body">
+    <div class="short"><h2>The short answer</h2><ul>{% for s in g.short_html %}<li>{{ s | safe }}</li>{% endfor %}</ul></div>
+    {{ body_html | safe }}
+  </div>
+</article>
+<section class="band tint"><div class="wrap">
+  <h2>Read next</h2>
+  <ul class="cards">{% for r in related %}
+    <li><a href="{{ u('guides/' + r.slug + '/') }}"><div class="pic">{{ icon(r.icon) | safe }}</div><div class="txt"><h3>{{ r.title }}</h3><p>{{ r.description }}</p></div></a></li>{% endfor %}
+  </ul>
+</div></section>
+{% endblock %}

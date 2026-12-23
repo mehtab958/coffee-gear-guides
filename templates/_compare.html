@@ -1,0 +1,2 @@
+<div class="scroll"><table><thead><tr><th>Model</th>{% for c in cols %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+<tbody>{% for p in rows %}<tr><th scope="row"><a href="#{{ p.slug }}">{{ p.name }}</a></th>{% for c in cols %}<td>{{ p.specs.get(c, 'Not stated') }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>

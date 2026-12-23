@@ -1,0 +1,464 @@
+# One entry per product. To earn commission, the tracking IDs in config.yaml are enough.
+#
+#   asin_us / asin_uk   Amazon's 10-character product code, from the product page address (/dp/XXXXXXXXXX)
+#   link_us / link_uk   optional: a full link copied from Amazon's own link tool; it wins over the ASIN
+#   search              used when there is no ASIN or link: opens an Amazon search instead
+
+# ---------- Grinders ----------
+baratza-encore:
+  name: Baratza Encore
+  best_for: The simple electric grinder for filter coffee
+  asin_us: B007F183LK
+  specs: {Type: Electric, Burrs: 40 mm conical, Settings: "40 (250 to 1,200 microns)", Espresso: "Not its strength", Warranty: 1 year}
+  good:
+    - One dial and a pulse button, with little to learn
+    - Covers pour-over, drip, AeroPress and French press
+  watch:
+    - Its 40 steps are spread over the whole range, so there is little fine-tuning for espresso
+    - Plastic body
+  sources:
+    - {name: Baratza spec sheet, url: "https://assets.breville.com/ZCG485/Encore+Documents/Encore-Product+Sheet-v2.2_2023-EN.pdf"}
+baratza-encore-esp:
+  name: Baratza Encore ESP
+  best_for: One electric grinder for both filter and espresso
+  asin_us: B0BW272XCV
+  specs: {Type: Electric, Burrs: 40 mm conical, Settings: "40 (1 to 20 espresso, 21 to 40 filter)", Espresso: "Yes", Warranty: 1 year}
+  good:
+    - Half the dial is small steps for espresso, half is larger steps for filter
+    - Tom's Guide measured very low retention, about 1.55%
+  watch:
+    - Tom's Guide found the grind less even at coarse settings
+    - Not fine enough for Turkish coffee, according to the same test
+  sources:
+    - {name: Baratza spec sheet, url: "https://assets.breville.com/ZCG495/Encore+ESP+Documents/Encore+ESP-Product+Sheet-v2.2_2023-EN.pdf"}
+    - {name: Tom's Guide test, url: "https://www.tomsguide.com/best-picks/best-coffee-grinder"}
+fellow-opus-2:
+  name: Fellow Opus 2
+  best_for: Stepless control for people who switch brew methods
+  asin_us: B0FPCHNSX2
+  specs: {Type: Electric, Burrs: 48 mm conical, Settings: "48 marked, stepless dial", Espresso: "Yes", Warranty: 2 years}
+  good:
+    - Separate catch cups for espresso and for brewed coffee
+    - Compact at 13 cm (5.1 in) wide, and stops by itself
+  watch:
+    - You weigh and load each dose, up to 100 g, with no bean hopper to store coffee
+    - The older Opus has 40 mm burrs, so check the listing says Opus 2
+  sources:
+    - {name: Fellow Opus 2 page, url: "https://fellowproducts.com/pages/opus-is-coming"}
+    - {name: Fellow comparison, url: "https://fellowproducts.com/pages/compare-grinders"}
+fellow-ode-2:
+  name: Fellow Ode Gen 2
+  best_for: The upgrade for people who only brew filter
+  asin_us: B0BLRMCM9Y
+  specs: {Type: Electric, Burrs: 64 mm flat, Settings: "31", Espresso: "No", Warranty: "Not stated"}
+  good:
+    - The largest burrs in this guide
+    - Built only for filter, from AeroPress and pour-over to cold brew
+  watch:
+    - Fellow says plainly that it does not grind for espresso
+    - Fellow's comparison lists it well above the Opus 2 in price
+  sources:
+    - {name: Fellow comparison, url: "https://fellowproducts.com/pages/compare-grinders"}
+oxo-burr-grinder:
+  name: OXO Conical Burr Grinder
+  best_for: A fill-it-and-forget-it grinder for drip machines
+  search: OXO Brew conical burr coffee grinder
+  specs: {Type: Electric, Burrs: Stainless steel conical, Settings: "15, plus micro-settings", Espresso: "Not stated", Warranty: "Not stated"}
+  good:
+    - Hopper holds 340 g (12 oz) of beans
+    - A small number of clear settings
+  watch:
+    - OXO does not publish the burr size
+    - Fewer steps than the Baratza models
+  sources:
+    - {name: OXO product page, url: "https://www.oxo.com/conical-burr-coffee-grinder.html"}
+kingrinder-k6:
+  name: KINGrinder K6
+  best_for: The hand grinder that covers nearly everything
+  asin_us: B0BYJ592MK
+  search: KINGrinder K6
+  specs: {Burrs: 48 mm steel, Step size: 16 microns, Capacity: 35 g, Adjustment: "Outside dial, 240 clicks a turn"}
+  good:
+    - CoffeeGeek calls it one of the best-value hand grinders
+    - Adjusts from the outside, without taking it apart
+  watch:
+    - The handle does not fold
+    - CoffeeGeek notes that some of its readers reported build-quality concerns
+  sources:
+    - {name: CoffeeGeek hand grinder guide, url: "https://coffeegeek.com/guides/feature-guides/best-manual-coffee-grinders-guide-2025/"}
+1zpresso-q-air:
+  name: 1Zpresso Q Air
+  best_for: The light travel grinder that fits inside an AeroPress
+  asin_us: B0CJ4YFMQ9
+  specs: {Burrs: 38 mm steel, Step size: About 25 microns, Capacity: "18 g, 20 g at most", Adjustment: Inside dial}
+  good:
+    - CoffeeGeek weighed it at 361 g and confirmed it fits in the AeroPress plunger
+    - CoffeeGeek found fewer fine particles than a Baratza Encore at coarser settings
+  watch:
+    - You remove the catch cup to change the setting
+    - Plastic outer body, and espresso takes real effort
+  sources:
+    - {name: CoffeeGeek review, url: "https://coffeegeek.com/reviews/snapshot/1zpresso-q-air-grinder-review-compact-travel-grinder-with-big-performance"}
+    - {name: Tom's Guide test, url: "https://www.tomsguide.com/best-picks/best-coffee-grinder"}
+timemore-c3-esp-pro:
+  name: Timemore C3 ESP Pro
+  best_for: A folding handle and finer steps in a mid-range body
+  search: Timemore C3 ESP Pro
+  specs: {Burrs: 40 mm steel, Step size: "Not stated", Capacity: "Not stated", Adjustment: "Inside dial, small steps"}
+  good:
+    - CoffeeGeek praises its build quality and value
+    - The handle folds flat for a drawer or bag
+  watch:
+    - Timemore sells several C3 versions with similar names, so check for "ESP Pro"
+  sources:
+    - {name: CoffeeGeek hand grinder guide, url: "https://coffeegeek.com/guides/feature-guides/best-manual-coffee-grinders-guide-2025/"}
+kingrinder-p2:
+  name: KINGrinder P2
+  best_for: The lowest-cost sensible start
+  search: KINGrinder P2
+  specs: {Burrs: 38 mm steel, Step size: "33 microns stated", Capacity: 20 g, Adjustment: Stepped}
+  good:
+    - The lowest-priced pick in CoffeeGeek's hand grinder guide
+    - Suited to pour-over and AeroPress
+  watch:
+    - CoffeeGeek found it makes more fine dust and is weak for espresso
+    - CoffeeGeek measured smaller steps than the maker states
+  sources:
+    - {name: CoffeeGeek hand grinder guide, url: "https://coffeegeek.com/guides/feature-guides/best-manual-coffee-grinders-guide-2025/"}
+
+# ---------- AeroPress ----------
+aeropress-original:
+  name: AeroPress Original
+  best_for: The one most people should buy
+  asin_us: B0047BIWSK
+  specs: {Capacity: 10 oz (295 ml), Material: Polypropylene, Size: '5.25 x 4.2 in', In the box: "Paper filters, stirrer, scoop"}
+  good:
+    - The same brew size and kit as the Clear, in opaque plastic
+    - Takes standard AeroPress filters and accessories
+  watch:
+    - No cup or lid, so it needs a sturdy mug to press into
+  sources: &aero
+    - {name: AeroPress model comparison, url: "https://aeropress.com/pages/compare-aeropress"}
+aeropress-clear:
+  name: AeroPress Clear
+  best_for: The Original, but you can watch it brew
+  asin_us: B0C3KDC3FJ
+  specs: {Capacity: 10 oz (295 ml), Material: Tritan plastic, Size: '5.25 x 4.2 in', In the box: "Paper filters, stirrer, scoop"}
+  good:
+    - See-through body, also sold in several colours
+  watch:
+    - Same size and kit as the Original, so you are paying for looks
+  sources: *aero
+aeropress-go:
+  name: AeroPress Go
+  best_for: Travel, offices and small bags
+  asin_us: B07YVL8SF3
+  specs: {Capacity: 8 oz (235 ml), Material: Polypropylene, Size: '4.5 x 3.6 in', In the box: "Filters, stirrer, scoop, cup, lid, filter holder"}
+  good:
+    - Packs inside its own cup, with a lid and filter holder
+  watch:
+    - Brews 8 oz against the Original's 10 oz
+  sources: *aero
+aeropress-xl:
+  name: AeroPress XL
+  best_for: Two mugs in one press
+  search: AeroPress XL coffee press carafe
+  specs: {Capacity: 20 oz (590 ml), Material: Polypropylene with Tritan carafe, Size: '7.6 x 4.6 in', In the box: "Carafe, XL filters, XL stirrer, scoop"}
+  good:
+    - Twice the capacity of the Original, with a carafe to press into
+  watch:
+    - Uses its own XL filters, not the standard ones
+    - Much taller, so check your cupboard
+  sources: *aero
+
+# ---------- Kettles ----------
+fellow-stagg-ekg:
+  name: Fellow Stagg EKG
+  best_for: Exact temperature, held while you brew
+  asin_us: B077JBQZPX
+  specs: {Capacity: 0.9 L (30 oz), Temperature: "40 to 100 °C, any degree", Hold: Up to 60 minutes, Power: Up to 1200 W, Warranty: 2 years}
+  good:
+    - Set any temperature from 40 to 100 °C (104 to 212 °F)
+    - Holds that temperature for 15, 30, 45 or 60 minutes
+  watch:
+    - Several versions exist (EKG, EKG Pro, Studio), so compare what each adds
+    - 0.9 L is small for a family making tea
+  sources:
+    - {name: Fellow product page, url: "https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle?variant=45391756918884"}
+cosori-gooseneck:
+  name: COSORI Electric Gooseneck Kettle
+  best_for: Useful temperature control without paying for design
+  asin_us: B07T1CH2HH
+  specs: {Capacity: 0.8 L, Temperature: 5 presets, Hold: Up to 60 minutes, Power: 1200 W, Warranty: 2 years}
+  good:
+    - Five presets cover common coffee and tea temperatures
+    - Keeps water warm for up to an hour
+  watch:
+    - Presets only, so you cannot dial in an exact degree
+    - COSORI also sells a separate app-connected version with a similar name
+  sources:
+    - {name: COSORI product page, url: "https://cosori.com/products/original-electric-gooseneck-kettle-black"}
+hario-buono-electric:
+  name: Hario V60 Buono Electric
+  best_for: A gooseneck that simply boils
+  asin_us: B0140T1212
+  specs: {Capacity: 0.8 L, Temperature: No control, Hold: "None listed", Power: 1000 W, Warranty: "Not stated"}
+  good:
+    - The classic Buono spout with an electric base
+  watch:
+    - Hario states that it has no temperature control
+    - You will need a thermometer, or a short wait after boiling
+  sources:
+    - {name: Hario USA product page, url: "https://www.hario-usa.com/products/v60-buono-electric-drip-kettle"}
+hario-buono-stovetop:
+  name: Hario V60 Buono Stovetop 1.2 L
+  best_for: Slow, steady pouring with nothing to plug in
+  asin_us: B000IGOXLS
+  specs: {Capacity: 0.8 L usable, Temperature: No control, Hold: None, Power: Stovetop, Warranty: "Not stated"}
+  good:
+    - Stainless steel body and lid, with no electronics to fail
+  watch:
+    - Sold as 1.2 L, but Hario gives 800 ml as the practical amount
+    - Hario's page does not say whether it suits induction, so check before buying
+  sources:
+    - {name: Hario USA product page, url: "https://www.hario-usa.com/products/v60-buono-drip-kettle"}
+
+# ---------- Pour-over ----------
+hario-v60:
+  name: Hario V60 Plastic 02
+  best_for: The low-cost dripper that rewards practice
+  asin_us: B006IKMUIG
+  specs: {Makes: 2 to 4 cups, Material: Plastic, Filter: Paper cone, Forgiving: "Least"}
+  good:
+    - Usually the cheapest way into pour-over
+    - Tom's Guide likes that it is compact and easy to clean
+  watch:
+    - Tom's Guide found it needs more precise pouring than the others
+  sources:
+    - {name: La Cabra product page, url: "https://us.lacabra.com/products/hario-v60-dripper-plastic"}
+    - {name: Tom's Guide test, url: "https://www.tomsguide.com/home/best-pour-over-coffee-makers"}
+kalita-wave:
+  name: Kalita Wave 185
+  best_for: The easiest dripper to get right
+  asin_us: B000X1AM0Y
+  specs: {Makes: 16 to 26 oz (470 to 770 ml), Material: Stainless steel, Filter: Flat-bottomed wave paper, Forgiving: "Most"}
+  good:
+    - Tom's Guide picks it as best for beginners, because it forgives uneven pours
+    - Flat base with three drain holes
+  watch:
+    - Needs its own wave filters, size 185
+    - Look-alikes are sold as "replacement for Kalita", so check the brand
+  sources:
+    - {name: Seattle Coffee Gear guide, url: "https://www.seattlecoffeegear.com/pages/product-resources/kalita-wave-stainless-steel-dripper-product-guide"}
+    - {name: Tom's Guide test, url: "https://www.tomsguide.com/home/best-pour-over-coffee-makers"}
+chemex-6:
+  name: Chemex Classic 6-Cup
+  best_for: Several clean, light cups in one go
+  asin_us: B0000YWF5E
+  specs: {Makes: 30 oz (890 ml), Material: Borosilicate glass, Filter: Thick bonded paper, Forgiving: "Middle"}
+  good:
+    - Brewer and serving jug in one
+    - Thick filters give a smooth, clean cup, according to Tom's Guide
+  watch:
+    - Its "cups" are 5 oz, so six cups is about three mugs
+    - Glass, and the wood collar comes off for washing
+  sources:
+    - {name: Seattle Coffee Gear guide, url: "https://www.seattlecoffeegear.com/pages/product-resources/chemex-classic-series-coffeemaker-product-guide"}
+    - {name: Tom's Guide test, url: "https://www.tomsguide.com/home/best-pour-over-coffee-makers"}
+
+# ---------- French press ----------
+espro-p7:
+  name: ESPRO P7
+  best_for: Less grit, hotter coffee, no glass to break
+  asin_us: B011WTMH4O
+  specs: {Capacity: 18 or 32 oz, Body: Insulated stainless steel, Filter: Double micro-filter, Smallest brew: "24 oz in the 32 oz size"}
+  good:
+    - Two nested micro-filters hold back more sediment than a single mesh
+    - Insulated steel body
+  watch:
+    - The 32 oz size needs at least 24 oz per brew, so buy the 18 oz for one person
+    - ESPRO's own page gives both "60+ minutes" and "2+ hours" for heat, so treat either with care
+  sources:
+    - {name: ESPRO P7 page, url: "https://espro.com/collections/french-press/products/coffee-french-press-p7"}
+espro-p3:
+  name: ESPRO P3
+  best_for: The same double filter in a glass press
+  search: ESPRO P3 French press
+  specs: {Capacity: 18 or 32 oz, Body: Glass in a plastic frame, Filter: Double micro-filter, Smallest brew: "24 oz in the 32 oz size"}
+  good:
+    - The same double-filter idea as the steel P7
+    - Borosilicate glass, so you can see the brew
+  watch:
+    - No insulation, so pour it soon after pressing
+  sources:
+    - {name: ESPRO P3 page, url: "https://espro.com/collections/french-press/products/coffee-french-press-p3?variant=40619341381811"}
+bodum-chambord:
+  name: Bodum Chambord
+  best_for: The classic, if a little sediment does not bother you
+  search: Bodum Chambord French press 34 oz
+  specs: {Capacity: "34 oz (1 L), other sizes sold", Body: Glass in a steel frame, Filter: Single mesh, Smallest brew: "Not stated"}
+  good:
+    - Steel frame and plunger, in a design that dates from the 1950s
+  watch:
+    - A single mesh lets some fine grit through
+    - A shatterproof plastic version looks similar, so check which one you are ordering
+  sources:
+    - {name: "ESPRO's comparison (a competitor)", url: "https://espro.com/blogs/coffee-talk/bodum-french-press-review"}
+
+# ---------- Scales ----------
+timemore-basic-2:
+  name: Timemore Black Mirror Basic 2
+  best_for: The all-round coffee scale
+  asin_us: B07YCSF8VP
+  specs: {Maximum: 2 kg, Reads to: 0.1 g, Timer: "Yes, manual or automatic", Power: USB-C rechargeable, Size: 15 x 15 x 3.8 cm}
+  good:
+    - Tom's Guide liked the design, the timer and the 0.1 g readings
+    - Rechargeable, with 24 hours of use claimed by Timemore
+  watch:
+    - Tom's Guide found the touch buttons easy to press by accident
+    - The live flow-rate number changes too fast to be useful, in the same review
+  sources:
+    - {name: Tom's Guide review, url: "https://www.tomsguide.com/home/coffee-scales/timemore-black-mirror-basic-2-coffee-scale-review"}
+hario-drip-scale:
+  name: Hario V60 Drip Scale
+  best_for: Simple weight and time for pour-over
+  search: Hario V60 drip scale timer
+  specs: {Maximum: 2 kg, Reads to: 0.1 g, Timer: "Yes, manual", Power: Rechargeable by USB, Size: 12 x 19 x 2.9 cm}
+  good:
+    - Weight and time side by side, with a separate timer button
+  watch:
+    - "Accuracy loosens with weight: within 0.2 g up to 200 g, but within 3 g above 500 g"
+    - Older battery-powered versions are still around, so check the listing
+  sources:
+    - {name: Seattle Coffee Gear guide, url: "https://www.seattlecoffeegear.com/pages/product-resources/hario-v60-drip-scale-product-guide"}
+    - {name: Hario, url: "https://global.hario.com/product/coffee/scale/VSTN.html"}
+
+# ---------- Drip machines ----------
+moccamaster-kbgv:
+  name: Moccamaster KBGV Select
+  best_for: The one to keep for years
+  asin_us: B093DYPBYR
+  search: Moccamaster KBG Select
+  specs: {Capacity: 1.25 L (40 oz), Carafe: Glass on a hotplate, Extras: Half-carafe switch, SCA certified: "Yes", Warranty: 5 years}
+  good:
+    - Five-year warranty
+    - A switch adjusts the brew for a half or full pot
+  watch:
+    - Glass jug on a hotplate that turns off after 100 minutes, so coffee is best poured early
+    - In the UK the matching model is called KBG Select
+  sources:
+    - {name: Moccamaster USA, url: "https://us.moccamaster.com/products/kbgv-select?variant=46144651821219"}
+    - {name: SCA certified list, url: "https://sca.coffee/certified-home-brewer"}
+oxo-8-cup:
+  name: OXO Brew 8-Cup
+  best_for: One mug on weekdays, a pot at weekends
+  asin_us: B07H9G93WK
+  specs: {Capacity: 8 cups, Carafe: Insulated steel, Extras: Brews a single mug, SCA certified: "Yes", Warranty: "Not stated"}
+  good:
+    - Brews by the cup or by the carafe
+    - Insulated carafe, so no hotplate cooking the coffee
+  watch:
+    - The single-serve basket is described as an optional accessory, so check what is in the box
+    - A US model. UK buyers should check for a UK-voltage version
+  sources:
+    - {name: OXO product page, url: "https://www.oxo.com/8-cup-coffee-maker.html"}
+    - {name: SCA certified list, url: "https://sca.coffee/certified-home-brewer"}
+breville-luxe:
+  name: Breville Luxe Brewer Thermal
+  best_for: People who want to adjust everything
+  asin_us: B0F48KZ5VR
+  specs: {Capacity: 60 oz (1.8 L), Carafe: Insulated steel, Extras: "Cold brew, 24-hour timer, custom settings", SCA certified: "Yes", Warranty: "Not stated"}
+  good:
+    - Change the bloom, temperature and flow rate yourself
+    - Breville says the carafe keeps coffee above 65 °C (150 °F) for up to 4 hours
+  watch:
+    - More menus than most people need for a morning pot
+    - Breville trades as Sage in the UK, so search under that name there
+  sources:
+    - {name: Breville product page, url: "https://www.breville.com/en-us/product/bdc465?sku=BDC465BSS1BNA1"}
+    - {name: SCA certified list, url: "https://sca.coffee/certified-home-brewer"}
+
+# ---------- Moka pots ----------
+bialetti-moka-express:
+  name: Bialetti Moka Express
+  best_for: The original, for gas and electric hobs
+  asin_us: B000CNY6UK
+  search: Bialetti Moka Express 6 cup
+  specs: {Material: Aluminium, Induction: "Only with an adapter plate", Sizes: "1 to 18 cups", 6-cup makes: 250 ml}
+  good:
+    - The widest choice of sizes
+    - Simple, with parts that are easy to replace
+  watch:
+    - Will not work on induction without Bialetti's separate plate
+  sources:
+    - {name: Bialetti Moka Express page, url: "https://www.bialetti.com/au_en/moka-pot-italian-coffee-maker-1.html"}
+bialetti-venus:
+  name: Bialetti Venus
+  best_for: All-steel, and ready for induction
+  asin_us: B07ZKZXM4B
+  search: Bialetti Venus induction 6 cup
+  specs: {Material: 18/10 stainless steel, Induction: "Yes", Sizes: "4, 6 or 10 cups", 6-cup makes: 7.9 oz (235 ml)}
+  good:
+    - Works on gas, electric and induction with no adapter
+    - Stainless steel throughout
+  watch:
+    - Only three sizes, and nothing for a single small cup
+  sources:
+    - {name: Bialetti Venus page, url: "https://www.bialetti.com/us_en/moka-pot-3-cup-6-cup-italian-stovetop-4.html"}
+bialetti-moka-induction:
+  name: Bialetti Moka Induction
+  best_for: The classic shape on an induction hob
+  asin_us: B089LY6WFR
+  search: Bialetti Moka Induction 6 cup
+  specs: {Material: "Aluminium, steel-clad base", Induction: "Yes", Sizes: "4 or 6 cups", 6-cup makes: 9.1 oz (270 ml)}
+  good:
+    - Steel outside for induction, aluminium inside to spread heat
+    - Keeps the familiar eight-sided aluminium top
+  watch:
+    - Two sizes only
+    - Bialetti's page and its Amazon listing give slightly different volumes
+  sources:
+    - {name: Bialetti Moka Induction page, url: "https://www.bialetti.com/us_en/moka-pot-3-cup-6-cup-italian-stovetop-2.html"}
+
+# ---------- Cold brew ----------
+toddy-home:
+  name: Toddy Cold Brew System
+  best_for: A big batch of concentrate for the week
+  asin_us: B0006H0JVW
+  specs: {Makes: Up to 48 oz (1.4 L) concentrate, Coffee per batch: 12 oz (340 g), Filter: Reusable felt, Steep: 8 to 24 hours}
+  good:
+    - The largest batch here, and it is concentrate that you dilute
+    - Toddy says concentrate keeps for up to two weeks in the fridge
+  watch:
+    - Uses a whole bag of coffee each time
+    - Felt filters last up to 10 brews or 3 months, then need replacing
+  sources:
+    - {name: Toddy brewing guide, url: "https://toddycafe.com/downloads/toddy_retail_instructions.pdf"}
+    - {name: Toddy spec sheet, url: "https://wholesale.toddycafe.com/downloads/TODDY_THM_spec.pdf"}
+hario-mizudashi:
+  name: Hario Mizudashi 1 L
+  best_for: The easy fridge jug
+  asin_us: B001VPXEBU
+  search: Hario Mizudashi cold brew coffee pot 1000ml
+  specs: {Makes: 1 L ready to drink, Coffee per batch: "Not stated", Filter: Built-in reusable mesh, Steep: At least 8 hours}
+  good:
+    - Brews and serves in one glass jug
+    - Dishwasher safe, according to Hario UK
+  watch:
+    - Makes drinking-strength coffee, so a litre does not go as far as concentrate
+    - Glass
+  sources:
+    - {name: Hario UK product page, url: "https://www.hario.co.uk/products/hario-mizudashi-cold-brew-coffee-maker-brown-1l"}
+oxo-cold-brew:
+  name: OXO Cold Brew Coffee Maker
+  best_for: Concentrate without paper or felt filters
+  search: OXO cold brew coffee maker
+  specs: {Makes: Concentrate, Coffee per batch: "Not stated", Filter: Reusable steel mesh, Steep: Overnight}
+  good:
+    - Fine steel filter that you rinse and reuse
+    - Drains into a glass carafe
+  watch:
+    - A stand with several parts, at 37 cm (14.7 in) tall
+    - OXO sells more than one size, so check the capacity on the listing
+  sources:
+    - {name: OXO bundle page with specs, url: "https://www.oxo.com/cold-brew-coffee-maker-conical-burr-coffee-grinder-bundle.html"}

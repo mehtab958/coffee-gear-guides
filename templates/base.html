@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ root }}feed.xml">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:type" content="{{ og_type }}">
+{% if og_image %}<meta property="og:image" content="{{ og_image }}">
+<meta name="twitter:card" content="summary_large_image">
+{% endif %}<link rel="stylesheet" href="{{ root }}static/style.css">
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="{{ u() }}">{{ site.name }}</a>
+  <nav><a href="{{ u() }}#guides">Guides</a><a href="{{ u('about/') }}">How we compare</a></nav>
+</div></header>
+{% if live %}<div class="notice"><div class="wrap">As an Amazon Associate I earn from qualifying purchases. Links marked “paid link” may earn this site a commission.</div></div>{% endif %}
+<main>{% block main %}{% endblock %}</main>
+<footer><div class="wrap">
+  {% if live %}<p>As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.</p>{% endif %}
+  <p>Guides are researched and drafted with AI help from manufacturers’ specifications and published tests. We have not tested these products ourselves. Prices and stock are shown on Amazon, because they change often.</p>
+  <p><a href="{{ u('about/') }}">How we compare</a> · <a href="{{ u('privacy/') }}">Privacy</a> · <a href="{{ u('contact/') }}">Contact</a> · © {{ year }} {{ site.name }}</p>
+</div></footer>
+</body>
+</html>

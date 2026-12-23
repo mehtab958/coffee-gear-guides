@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero"><div class="wrap">
+  <div class="hero-text">
+    <h1>Buy the right coffee gear once</h1>
+    <p>Plain comparisons of grinders, brewers, kettles and scales, built from makers’ specs and published tests, with the source beside every pick.</p>
+    <p><a class="btn" href="{{ u('guides/first-home-coffee-setup/') }}">Start with a first setup</a></p>
+  </div>
+  {{ icon('hero') | safe }}
+</div></section>
+<section class="band" id="guides"><div class="wrap">
+  <h2>All guides</h2>
+  <ul class="cards">{% for g in guides %}
+    <li><a href="{{ u('guides/' + g.slug + '/') }}"><div class="pic">{{ icon(g.icon) | safe }}</div><div class="txt"><h3>{{ g.title }}</h3><p>{{ g.description }}</p></div></a></li>{% endfor %}
+  </ul>
+</div></section>
+<section class="band tint"><div class="wrap">
+  <h2>Not sure where to start?</h2>
+  <dl class="ask">
+    <div><dt>One mug, quick clean-up</dt><dd><a href="{{ u('guides/which-aeropress-to-buy/') }}">Pick an AeroPress</a></dd></div>
+    <div><dt>A pot for the whole house</dt><dd><a href="{{ u('guides/best-drip-coffee-makers/') }}">Certified drip machines</a></dd></div>
+    <div><dt>Strong and stovetop, induction hob</dt><dd><a href="{{ u('guides/which-moka-pot-to-buy/') }}">Moka pots by size and hob</a></dd></div>
+    <div><dt>Good beans, disappointing cup</dt><dd><a href="{{ u('guides/best-coffee-grinders-for-home/') }}">Change the grinder first</a></dd></div>
+    <div><dt>Iced coffee all week</dt><dd><a href="{{ u('guides/best-cold-brew-makers/') }}">Cold brew makers</a></dd></div>
+    <div><dt>Heavy body, no paper filters</dt><dd><a href="{{ u('guides/best-french-presses/') }}">French presses</a></dd></div>
+  </dl>
+</div></section>
+{% endblock %}

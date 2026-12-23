@@ -1,0 +1,9 @@
+<div class="product" id="{{ p.slug }}">
+<header><h3>{{ p.name }}</h3><p>{{ verdict }}</p></header>
+<div class="in">
+<dl>{% for k, v in p.specs.items() %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+<div class="pc"><div><h4>Why pick it</h4><ul>{% for x in p.good %}<li>{{ x }}</li>{% endfor %}</ul></div>
+<div><h4>Know before you buy</h4><ul>{% for x in p.watch %}<li>{{ x }}</li>{% endfor %}</ul></div></div>
+<p class="buy">{% for l in p.links %}<a class="btn{% if not loop.first %} alt{% endif %}" rel="sponsored nofollow noopener" target="_blank" href="{{ l.url }}">{% if l.kind == 'search' %}Find it on{% else %}See price on{% endif %} {{ l.label }}{% if l.paid %} (paid link){% endif %}</a>{% endfor %}</p>
+<p class="src">Sources: {% for s in p.sources %}<a rel="noopener" target="_blank" href="{{ s.url }}">{{ s.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+</div></div>

@@ -1,0 +1,8 @@
+<svg class="ico hero-art" viewBox="0 0 560 400" role="img" aria-label="Drawing of an enamel gooseneck kettle pouring into a coffee dripper beside a hand-cranked grinder">
+<circle class="sun" cx="300" cy="190" r="170"/>
+<g transform="translate(196 0) rotate(-14 160 120)"><path class="n" d="M268 96c62-14 66 48 34 112"/><path class="w" d="M150 82h112l24 130a16 16 0 0 1-16 18H142a16 16 0 0 1-16-18z"/><path class="n" d="M134 178C84 172 108 92 46 84"/><path class="b" d="M130 192h152l4 20a16 16 0 0 1-16 18H142a16 16 0 0 1-16-18z"/><path class="w" d="M156 82a50 30 0 0 1 100 0z"/><circle class="r" cx="206" cy="40" r="13"/></g>
+<path class="pour" d="M234 118C214 132 206 164 204 206"/>
+<path class="w" d="M128 196h144l-48 84h-48z"/><path class="r" d="M146 196h108l-12 20h-84z"/><path class="n" d="M272 208c32 0 26 44-18 40M148 280h104"/>
+<path class="w" d="M150 292h100l18 76a12 12 0 0 1-12 14H144a12 12 0 0 1-12-14z"/><path class="b" d="M142 330h116l10 38a12 12 0 0 1-12 14H144a12 12 0 0 1-12-14z"/>
+<g transform="translate(4 176)"><path class="n" d="M56 56V26h50"/><circle class="r" cx="110" cy="24" r="11"/><path class="w" d="M20 86a36 32 0 0 1 72 0z"/><path class="b" d="M22 86h68l-6 24H28z"/><path class="w" d="M14 110h84v80a14 14 0 0 1-14 14H28a14 14 0 0 1-14-14z"/><rect class="b" x="34" y="138" width="44" height="34" rx="5"/><circle class="r" cx="56" cy="155" r="6"/></g>
+<path class="n" d="M0 384h560"/></svg>
